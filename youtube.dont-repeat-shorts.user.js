@@ -1,13 +1,13 @@
 // ==UserScript==
 // @name         YouTube: Don't Repeat Shorts
 // @namespace    https://github.com/lexxsoft/tamper-monkey
-// @version      1.0.1
+// @version      1.0.2
 // @description  Prevents YouTube Shorts from looping automatically.
 // @author       lexxsoft
 // @homepageURL  https://github.com/lexxsoft/tamper-monkey
 // @supportURL   https://github.com/lexxsoft/tamper-monkey/issues
-// @downloadURL  https://raw.githubusercontent.com/lexxsoft/tamper-monkey/skelbiu/youtube.dont-repeat-shorts.user.js
-// @updateURL    https://raw.githubusercontent.com/lexxsoft/tamper-monkey/skelbiu/youtube.dont-repeat-shorts.user.js
+// @downloadURL  https://raw.githubusercontent.com/lexxsoft/tamper-monkey/master/youtube.dont-repeat-shorts.user.js
+// @updateURL    https://raw.githubusercontent.com/lexxsoft/tamper-monkey/master/youtube.dont-repeat-shorts.user.js
 // @match        https://www.youtube.com/*
 // @run-at       document-idle
 // @grant        none
