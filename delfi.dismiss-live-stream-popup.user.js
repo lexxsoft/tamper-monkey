@@ -8,7 +8,7 @@
 // @supportURL   https://github.com/lexxsoft/tamper-monkey/issues
 // @downloadURL  https://raw.githubusercontent.com/lexxsoft/tamper-monkey/master/delfi.dismiss-live-stream-popup.user.js
 // @updateURL    https://raw.githubusercontent.com/lexxsoft/tamper-monkey/master/delfi.dismiss-live-stream-popup.user.js
-// @icon         https://static.delfi.lt/portal/images/channel/delfi/favicon.ico
+// @icon         https://www.delfi.lt/favicon.ico
 // @match        https://www.delfi.lt/*
 // @match        https://delfi.lt/*
 // @run-at       document-idle
